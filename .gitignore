@@ -1,0 +1,11 @@
+# Compiled binaries
+comments/comment_system
+comment_system
+*.out
+*.exe
+*.o
+*.dSYM/
+
+# OS / Editor files
+.DS_Store
+.vscode/
